@@ -3,10 +3,10 @@ $${\color{#de0a26}\text{VEX/VOX -- 𖤐. (Fictionkin and Otherkin, Atheistic Sat
 
 $${\color{#de0a26}\text{(Vex is only allowed if it was an accident, or you're not yet used to my new name.)}}$$
 
-₊˚ ✧ ━━━━⊱⋆⊰━━━━ ✧ ₊˚
+$${\color{#de0a26}\text{₊˚ ✧ ━━━━⊱⋆⊰━━━━ ✧ ₊˚}}$$
 
 
-Non-sharing yume: Emma Swan. (OUAT)
+$${\color{#de0a26}\text{Non-sharing yume: Emma Swan. (OUAT)}}$$
 
 
 
