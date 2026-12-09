@@ -14,9 +14,9 @@ $${\color{#de0a26}\text{Non-sharing yumes: Emma Swan. (OUAT) , Movie Sonic. (STH
 
 
 
-nominations: [@Ponytowns-rewards](https://github.com/Ponytowns-rewards) [@daggerstruckmage](https://github.com/daggerstruckmage) [@piddlesjet](https://github.com/piddlesjet) [@piddlesjet](https://github.com/piddlesjet) [@Knox-Event](https://github.com/Knox-Event)
+nominations: [@Ponytowns-rewards](https://github.com/Ponytowns-rewards) [@daggerstruckmage](https://github.com/daggerstruckmage) [@piddlesjet](https://github.com/piddlesjet) [@piddlesjet](https://github.com/piddlesjet) [@Knox-Event](https://github.com/Knox-Event)  [@marvelous-pt](https://github.com/marvelous-pt)
 
-FINALLY.. PONYTOWN'S VOX BY: [@marvelous-pt](https://github.com/marvelous-pt)
+
 
 
 
