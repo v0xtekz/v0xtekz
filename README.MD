@@ -10,7 +10,8 @@ $${\color{#de0a26}\text{Non-sharing yume: Emma Swan. (OUAT)}}$$
 
 
 
-<p align="center">(https://files.catbox.moe/403719.jpg)</p>
+  <img src="https://files.catbox.moe/403719.jpgwidth="400">
+</p>
 
 
 nominations: ponytown's Regina Mills by: [@Ponytowns-rewards](https://github.com/Ponytowns-rewards) [@daggerstruckmage](https://github.com/daggerstruckmage) , ponytown's Venom by: [@piddlesjet](https://github.com/piddlesjet) ponytown's Catnap by: [@piddlesjet](https://github.com/piddlesjet) [@Knox-Event](https://github.com/Knox-Event)
