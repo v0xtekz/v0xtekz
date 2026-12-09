@@ -1,5 +1,5 @@
 
-VEX/VOX -- 𖤐. (Fictionkin and Otherkin, Atheistic Satanism. I do NOT partake in rituals or sacrifice.)
+$${\color{#8B0000}\text{VEX/VOX -- 𖤐. (Fictionkin and Otherkin, Atheistic Satanism. I do NOT partake in rituals or sacrifice.)}}$$
 
 (Vex is only allowed if it was an accident, or you're not yet used to my new name.)
 
