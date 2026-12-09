@@ -10,7 +10,7 @@ $${\color{#de0a26}\text{Non-sharing yume: Emma Swan. (OUAT)}}$$
 
 
 
-$${\color{#de0a26}\text![imagealt](https://files.catbox.moe/403719.jpg)}}$$
+![imagealt](https://files.catbox.moe/403719.jpg)
 
 
 
