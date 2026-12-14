@@ -1,16 +1,16 @@
 
-$${\color{#de0a26}\text{𝑽𝒐𝒙/𝑺𝒉𝒂𝒅𝒐𝒘. -- 𖤐. (Fictionkin and Otherkin, Atheistic Satanism. I do NOT partake in rituals or sacrifice.)}}$$
+$${\color{#7950BA}\text{𝑽𝒐𝒙/𝑨𝒎𝒊𝒕𝒚. -- 𖤐. (Fictionkin and Otherkin, Atheistic Satanism. I do NOT partake in rituals or sacrifice.)}}$$
 
-$${\color{#de0a26}\text{(Vex is only allowed if it was an accident, or you're not yet used to my new names.)}}$$
+$${\color{#7950BA}\text{(Vex is only allowed if it was an accident, or you're not yet used to my new names.)}}$$
 
-$${\color{#de0a26}\text{₊˚ ✧ ━━━━⊱⋆⊰━━━━ ✧ ₊˚}}$$
-
-
-$${\color{#de0a26}\text{Non-sharing yumes: Emma Swan. (OUAT) , Movie Sonic. (STH)}}$$
+$${\color{#7950BA}\text{₊˚ ✧ ━━━━⊱⋆⊰━━━━ ✧ ₊˚}}$$
 
 
+$${\color{#7950BA}\text{Non-sharing yumes: Emma Swan. (OUAT) , Movie Sonic. (STH) , Luz Noceda (AT 15.) (TOH)}}$$
 
-![imagealt](https://files.catbox.moe/0tqxmt.png)
+
+
+![imagealt](https://files.catbox.moe/kddb89.png)
 
 
 
